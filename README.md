@@ -1,4 +1,4 @@
-Hello There!
+# **Hello There**
 Welcome to the most Light-Weight Camera out of Existence! 
 
 Requirements to run the App:
