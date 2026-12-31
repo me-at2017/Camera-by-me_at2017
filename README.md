@@ -1,4 +1,4 @@
-# **Welcome to the most Light-Weight Camera out of Existence! **
+# **Welcome to the most Light-Weight Camera out of Existence!**
 Requirements to run the App:
 Android 7.0 or Higher
 1GB RAM or Higher
